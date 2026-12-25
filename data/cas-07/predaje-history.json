@@ -1,0 +1,82 @@
+{
+  "schema": "pud/predaje-history@1",
+  "cas": "07",
+  "receipts": [
+    {
+      "depoId": "2026-12-24-pud-03",
+      "at": "2026-12-24T00:03:21.158Z",
+      "source": "mejl, prosleđeno 23.12.2026: jedna dopuna za čas 07 (poslata 17.11.) — fotografije sa posete udruženju 13.11.",
+      "manifest": "MANIFEST-depo-2026-12-24-pud-03.json",
+      "manifestSha256": "90f9d64e04cea9328966b89685e3db630258b5b50d06dd06275565ebd8685f05",
+      "novih": 8,
+      "istih": 0,
+      "filesCount": 8,
+      "files": [
+        {
+          "file": "slike/10-imre-halas/01.heic",
+          "izvorFile": "raw/6/20261113_132134.heic",
+          "rb": 10,
+          "sha256": "c0f8aaa101f296c1186dc99261138cb55378b71e50b26efdcaf242b5617962de",
+          "bytes": 978506,
+          "mtime": "2026-12-23T23:02:56.568Z"
+        },
+        {
+          "file": "slike/10-imre-halas/02.jpg",
+          "izvorFile": "raw/6/20261113_132423.jpg",
+          "rb": 10,
+          "sha256": "d0a36a905518714d6410fa14315b7a0c3042192118852ee37ce1c101b1830eef",
+          "bytes": 3684359,
+          "mtime": "2026-12-23T23:03:03.774Z"
+        },
+        {
+          "file": "slike/10-imre-halas/03.jpg",
+          "izvorFile": "raw/6/20261113_132425.jpg",
+          "rb": 10,
+          "sha256": "b1dc16fdee4d70ff3ebb21af5fa3cf7115129a633913767b0b97c4f9f2481b6f",
+          "bytes": 3703367,
+          "mtime": "2026-12-23T23:03:10.012Z"
+        },
+        {
+          "file": "slike/10-imre-halas/04.heic",
+          "izvorFile": "raw/6/20261113_132708.heic",
+          "rb": 10,
+          "sha256": "87a153da7dce4105271c801455b2afdd466941c12088a35c2a3c93af7940927b",
+          "bytes": 1434076,
+          "mtime": "2026-12-23T23:03:16.981Z"
+        },
+        {
+          "file": "slike/10-imre-halas/05.jpg",
+          "izvorFile": "raw/6/20261113_132845.jpg",
+          "rb": 10,
+          "sha256": "4f7691bbaba983d9c275a19d68c3d4971f5a631071109175a355839e81901305",
+          "bytes": 3604175,
+          "mtime": "2026-12-23T23:03:18.947Z"
+        },
+        {
+          "file": "slike/10-imre-halas/06.jpg",
+          "izvorFile": "raw/6/20261113_132848.jpg",
+          "rb": 10,
+          "sha256": "5a527bcfb6c58c446b24c1dac9ebfb45697e7a04c55bea09cdc3f03ecea3f0f5",
+          "bytes": 3660646,
+          "mtime": "2026-12-23T23:03:38.471Z"
+        },
+        {
+          "file": "slike/10-imre-halas/07.jpg",
+          "izvorFile": "raw/6/20261113_132850.jpg",
+          "rb": 10,
+          "sha256": "c7ebb5f742afc6f70fa1eb2dd36eef768212de481cd2a37152f28df3dec6a2bc",
+          "bytes": 3679113,
+          "mtime": "2026-12-23T23:03:40.724Z"
+        },
+        {
+          "file": "slike/10-imre-halas/08.heic",
+          "izvorFile": "raw/6/20261113_133102.heic",
+          "rb": 10,
+          "sha256": "eeaf74d090ebdc3317a801d12077b0c3b489103602f5934ffba2e60674ced4d8",
+          "bytes": 1911070,
+          "mtime": "2026-12-23T23:03:42.264Z"
+        }
+      ]
+    }
+  ]
+}

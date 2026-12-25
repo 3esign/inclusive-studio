@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "at": "2026-12-17T23:29:47.059Z",
+  "source": "depo 2026-12-17-pud-01: mejl, prosleđeno 18.12.2026: četiri predaje za čas 11 (poslate 11.12. i 17.12.)",
+  "cas": "11",
+  "depoId": "2026-12-17-pud-01",
+  "files": [
+    {
+      "file": "slike/14-kecelja/01.jpeg",
+      "izvorFile": "raw/PUD 18 12 cas11/1/lea.jpeg",
+      "rb": 14,
+      "sha256": "228a93803162600c14cd3b33324fdaf2501dcc316c866b6734aff82e720a0d71",
+      "bytes": 134570,
+      "mtime": "2026-12-17T23:23:27.704Z"
+    },
+    {
+      "file": "slike/14-kecelja/02.jpeg",
+      "izvorFile": "raw/PUD 18 12 cas11/1/leaa.jpeg",
+      "rb": 14,
+      "sha256": "a7c2729ab2967f3b8d5faa79ef32c1459a59002c59bcfa779c1def3d8e7bc596",
+      "bytes": 243969,
+      "mtime": "2026-12-17T23:23:28.540Z"
+    },
+    {
+      "file": "slike/13-vrecice-sa-lavandom/01.jpeg",
+      "izvorFile": "raw/PUD 18 12 cas11/1/nadjaa.jpeg",
+      "rb": 13,
+      "sha256": "ea05128b39a9aee5b0bc42512b86e01c271387eb08c0a45297b6e75084f90e5c",
+      "bytes": 206692,
+      "mtime": "2026-12-17T23:23:29.291Z"
+    },
+    {
+      "file": "slike/13-vrecice-sa-lavandom/02.jpeg",
+      "izvorFile": "raw/PUD 18 12 cas11/1/nadjaaae.jpeg",
+      "rb": 13,
+      "sha256": "a8dc58a6add5129b1a88701ea0340383cbe13784fb09f795252c4f2a83e32cb6",
+      "bytes": 302265,
+      "mtime": "2026-12-17T23:23:30.171Z"
+    },
+    {
+      "file": "slike/13-vrecice-sa-lavandom/03.jpeg",
+      "izvorFile": "raw/PUD 18 12 cas11/1/nadjaae.jpeg",
+      "rb": 13,
+      "sha256": "ea3562e0b98410806690e9fb8935058a8c3db9b5d3cb1e1244922a8dcb88fd10",
+      "bytes": 234270,
+      "mtime": "2026-12-17T23:23:30.873Z"
+    },
+    {
+      "file": "slike/15-puzla-od-tekstila/01.jpeg",
+      "izvorFile": "raw/PUD 18 12 cas11/3/IMG_5772.jpeg",
+      "rb": 15,
+      "sha256": "f0237fbe8f3c95ef291498f8dde0bf9bfb4c094e7b1ba82769eeee62713f2cd2",
+      "bytes": 5625167,
+      "mtime": "2026-12-17T23:23:35.435Z"
+    },
+    {
+      "file": "slike/15-puzla-od-tekstila/02.jpeg",
+      "izvorFile": "raw/PUD 18 12 cas11/3/IMG_5773.jpeg",
+      "rb": 15,
+      "sha256": "7dd16a57f368eb3a8c02eaf0441e3e570a8b1fd77d1ba694bc96b8a53e1250b6",
+      "bytes": 6446420,
+      "mtime": "2026-12-17T23:23:37.246Z"
+    },
+    {
+      "file": "slike/16-podmetaci/01.jpeg",
+      "izvorFile": "raw/PUD 18 12 cas11/4/IMG_0481.jpeg",
+      "rb": 16,
+      "sha256": "2cf29f76393d00c835c7c436852e60f9674fc09fd25b2157c20c7b1b15db595e",
+      "bytes": 874730,
+      "mtime": "2026-12-17T23:23:38.893Z"
+    }
+  ]
+}

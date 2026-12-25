@@ -1,0 +1,85 @@
+{
+  "format": "inclusive-studio-material",
+  "version": 1,
+  "n": 13,
+  "state": "published",
+  "updated": "2026-12-25",
+  "title": { "en": "The detail that carries the project", "sr": "Detalj koji nosi projekat" },
+  "date": "2026-12-25",
+  "dateStatus": "confirmed",
+  "aim": {
+    "en": "You can resolve critical 1:10 architectural details (curb ramps, threshold drainage, handrail returns, tactile warning fields) with luminance contrast and year-5 durability.",
+    "sr": "Umeš da rešiš ključni izvođački detalj 1:10 (prelaz ivičnjaka, odvodnjavanje praga, završetak rukohvata, taktilna polja pažnje) sa proračunom kontrasta i trajnosti."
+  },
+  "bring": [
+    { "en": "Drafting tools, catalog of tactile pavers and handrail profiles, color swatches.", "sr": "Crtaći pribor, katalog taktilnih ploča i profila rukohvata, uzorci materijala i boja." }
+  ],
+  "blocks": [
+    {
+      "kind": "heading",
+      "text": {
+        "sr": "Zapisano posle časa — 25.12.2026.",
+        "en": "Recorded after class — 25 December 2026"
+      }
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "sr": "Nastavljen je rad na reciklaži tekstila, uz sedmu posetu udruženju „Živimo zajedno”. Zavedena su 34 prisustva; 28 radova je fotografisano u 28 galerija (73 fotografije), većina u rukama za stolom.",
+          "en": "Work on textile recycling continued, alongside the seventh visit to the “Živimo zajedno” association. 34 attendances are recorded; 28 works were photographed in 28 galleries (73 photographs), most of them in hands at the table."
+        },
+        {
+          "sr": "Svaki fotografisani rad otvara sopstvenu galeriju i povezan je sa studentskim dosijeom u Dnevniku.",
+          "en": "Each photographed work opens its own gallery and is linked to the student’s record in the Journal."
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "href": "cas-13.html",
+      "text": {
+        "sr": "Nedelja 13 — reciklaža tekstila u udruženju: 28 radova u 28 galerija (73 fotografije)",
+        "en": "Week 13 — textile recycling at the association: 28 works in 28 galleries (73 photographs)"
+      }
+    },
+    {
+      "kind": "link",
+      "href": "poseta-w13.html",
+      "text": {
+        "sr": "Poseta udruženju 25.12.2026 — četiri fotografije zajedničkog stola",
+        "en": "Association visit on 25 December 2026 — four photographs of the shared table"
+      }
+    },
+    {
+      "kind": "heading",
+      "text": { "en": "The millimetre where inclusion succeeds or fails", "sr": "Milimetar na kome inkluzija uspeva ili pada" }
+    },
+    {
+      "kind": "text",
+      "text": {
+        "en": "A 3 cm unrounded lip at a threshold can defeat an entire accessible ramp. In 1:10 and 1:20 details, we resolve the joint between inside and outside, handrail continuity (30 cm horizontal extension at ends), tactile contrast, and water drainage.",
+        "sr": "Nezaobljena ivica praga od 3 cm može poništiti celu pristupačnu rampu. U detaljima 1:10 i 1:20 rešavamo spoj unutrašnjeg i spoljašnjeg prostora, neprekidnost rukohvata (produžetak od 30 cm na krajevima), kontrast taktilnih traka i odvođenje atmosferske vode."
+      }
+    },
+    { "kind": "exercise", "ref": "threshold-detail" },
+    { "kind": "lab", "ref": "kontrast" },
+    {
+      "kind": "question",
+      "items": [
+        { "en": "What happens to your tactile surface in February under ice and snow, and who clears it?", "sr": "Šta se dešava sa taktilnim pločama u februaru pod ledom i snegom i ko ih čisti?" }
+      ]
+    }
+  ],
+  "revizije": [
+    {
+      "v": 1,
+      "datum": "2026-12-25",
+      "izvor": "Profesor predmeta, 25.12.2026. (zapisi 34 prisustva i 73 fotografija trinaestog časa).",
+      "sta": {
+        "sr": "Nedelja 13 je održana 25.12.2026, uz posetu udruženju; zavedena su 34 prisustva i 28 fotografisanih radova iz reciklaže tekstila u 28 galerija (73 fotografije). Pripremljeni blokovi ostaju na strani, ispod zapisa sa časa.",
+        "en": "Week 13 was held on 25 December 2026, alongside an association visit; 34 attendances and 28 photographed textile-recycling works in 28 galleries (73 photographs) are recorded. The prepared blocks remain on the page, below the record of the class."
+      }
+    }
+  ]
+}

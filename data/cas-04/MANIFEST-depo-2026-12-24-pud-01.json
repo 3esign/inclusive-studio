@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "at": "2026-12-24T00:03:20.243Z",
+  "source": "depo 2026-12-24-pud-01: mejl, prosleđeno 23.12.2026: dve predaje za čas 04 (poslate 24.10. i 27.10.) — prva maketa i ideja sa modelom",
+  "cas": "04",
+  "depoId": "2026-12-24-pud-01",
+  "files": [
+    {
+      "file": "slike/28-nikolina-pavkovic/01.jpeg",
+      "izvorFile": "raw/10/IMG_7134.jpeg",
+      "rb": 28,
+      "sha256": "0c2d2eea3419601be52886182abf020e2bcebe8f2dd31f1869f3796e480e7fb6",
+      "bytes": 342515,
+      "mtime": "2026-12-23T23:11:13.117Z"
+    },
+    {
+      "file": "slike/16-andrija-boskovic/01.jpeg",
+      "izvorFile": "raw/9/IMG_7565.jpeg",
+      "rb": 16,
+      "sha256": "e44f9b64fdf79dbea662f68a001e12c495419809eb9a17062dcb424fb3b2ace5",
+      "bytes": 4497739,
+      "mtime": "2026-12-23T23:10:14.859Z"
+    },
+    {
+      "file": "slike/16-andrija-boskovic/02.jpeg",
+      "izvorFile": "raw/9/IMG_7566.jpeg",
+      "rb": 16,
+      "sha256": "f38dfe7e1abd6f68a4cafab25eb97b043afa46dd9fcc11a740517ed48aba80e4",
+      "bytes": 3012789,
+      "mtime": "2026-12-23T23:10:11.748Z"
+    }
+  ]
+}

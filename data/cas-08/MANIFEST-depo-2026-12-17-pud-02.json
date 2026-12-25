@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "at": "2026-12-17T23:29:47.189Z",
+  "source": "depo 2026-12-17-pud-02: mejl, prosleđeno 18.12.2026: jedna naknadna kolokvijumska predaja za čas 08 (poslata 10.12., ponovljena 16.12.)",
+  "cas": "08",
+  "depoId": "2026-12-17-pud-02",
+  "files": [
+    {
+      "file": "slike/12-an-ela-erak/01.pdf",
+      "izvorFile": "raw/PUD 18 12 cas08/2/kolokvijum-univerzalni-dizajn.pdf",
+      "rb": 12,
+      "sha256": "82eb3672f5c356370ae89f14b3ccb1c78138e3aeb93c72188f6f561f71252dc1",
+      "bytes": 4684922,
+      "mtime": "2026-12-17T23:23:33.071Z"
+    }
+  ]
+}

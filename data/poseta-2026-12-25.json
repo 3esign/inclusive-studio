@@ -1,0 +1,223 @@
+{
+  "schema": "course-visit/v1",
+  "id": "poseta-udruzenje-2026-12-25",
+  "week": 13,
+  "occurredOn": "2026-12-25",
+  "place": {
+    "sr": "Udruženje „Živimo zajedno”, Beograd",
+    "en": "The Živimo zajedno association, Belgrade"
+  },
+  "source": {
+    "id": "teacher-2026-12-25-poseta",
+    "recordedOn": "2026-12-25",
+    "description": {
+      "sr": "Četiri objavljene fotografije sa posete udruženju „Živimo zajedno” (25.12.2026), unete kroz terenski prijemnik u dve kartice posete (šest fotografija). Skoro isti kadrovi ostali su samo u privatnom depou. Spisak studenata je spisak zavedenih na trinaestom času sa brojem indeksa (33 od 34; jedan zapis nema potpun indeks); poseban spisak prisutnih na poseti nije unet.",
+      "en": "Four published photographs from the visit to the “Živimo zajedno” association (25 December 2026), entered through the field receiver on two visit cards (six photographs). Near-identical frames stay only in the private archive. The student list is the list recorded at the thirteenth class with a student number (33 of 34; one entry has no complete number); a separate attendance list for the visit was not entered."
+    }
+  },
+  "participants": [
+    {
+      "name": "Teodora Todorić",
+      "studentNumber": "39/24"
+    },
+    {
+      "name": "Teodora Radojičić",
+      "studentNumber": "72/24"
+    },
+    {
+      "name": "Uroš Pavlović",
+      "studentNumber": "35/24"
+    },
+    {
+      "name": "Sara Janjić",
+      "studentNumber": "4/24"
+    },
+    {
+      "name": "Ognjen Mijaljević",
+      "studentNumber": "25/24"
+    },
+    {
+      "name": "Đurđa Petković",
+      "studentNumber": "76/24"
+    },
+    {
+      "name": "Davidović Anđelija",
+      "studentNumber": "99/24"
+    },
+    {
+      "name": "Anđela Cvetković",
+      "studentNumber": "125/24"
+    },
+    {
+      "name": "Boris Vulićević",
+      "studentNumber": "63/24"
+    },
+    {
+      "name": "Hana Demiri",
+      "studentNumber": "22/24"
+    },
+    {
+      "name": "Ksenija Kočić",
+      "studentNumber": "19/24"
+    },
+    {
+      "name": "Aleksa Tašković",
+      "studentNumber": "36/24"
+    },
+    {
+      "name": "Iva Mijanović",
+      "studentNumber": "28/24"
+    },
+    {
+      "name": "Iva Žunić",
+      "studentNumber": "110/24"
+    },
+    {
+      "name": "Nikolina Pavković",
+      "studentNumber": "111/24"
+    },
+    {
+      "name": "Ana Rangelov",
+      "studentNumber": "149/24"
+    },
+    {
+      "name": "Anđela Mićković",
+      "studentNumber": "37/24"
+    },
+    {
+      "name": "Anastasija Zdravković",
+      "studentNumber": "119/24"
+    },
+    {
+      "name": "Milica Jovanović",
+      "studentNumber": "24/24"
+    },
+    {
+      "name": "Nikola Pajić",
+      "studentNumber": "49/24"
+    },
+    {
+      "name": "Nađa Lutkić",
+      "studentNumber": "34/24"
+    },
+    {
+      "name": "Vanja Pejić",
+      "studentNumber": "194/25"
+    },
+    {
+      "name": "Vasilije Jovanović",
+      "studentNumber": "115/24"
+    },
+    {
+      "name": "Filip Maslovarić",
+      "studentNumber": "191/25"
+    },
+    {
+      "name": "Katarina Petrović",
+      "studentNumber": "79/24"
+    },
+    {
+      "name": "Lena Kovačić",
+      "studentNumber": "132/24"
+    },
+    {
+      "name": "Ivana Simić",
+      "studentNumber": "141/24"
+    },
+    {
+      "name": "Tijana Velemir",
+      "studentNumber": "51/24"
+    },
+    {
+      "name": "Katarina Ušjak",
+      "studentNumber": "86/24"
+    },
+    {
+      "name": "Nađa Stanić",
+      "studentNumber": "151/24"
+    },
+    {
+      "name": "Andrej Rackov",
+      "studentNumber": "41/24"
+    },
+    {
+      "name": "Anđela Erak",
+      "studentNumber": "193/26"
+    },
+    {
+      "name": "Petra Nešić",
+      "studentNumber": "94/24"
+    }
+  ],
+  "summary": {
+    "sr": "Sedma poseta udruženju, petak 25.12.2026. Na četiri fotografije: zajednički sto sa radovima časa — jelke od zelene trake, crveno cveće, vrećica sa iks-oksom, lik devojčice i upaljena lampa — i ruke koje nižu perle na žicu.",
+    "en": "The seventh association visit, Friday 25 December 2026. Across four photographs: the shared table with the class works — green ribbon trees, red flowers, the noughts-and-crosses pouch, the girl figure and the lit lamp — and hands threading beads onto a wire."
+  },
+  "photos": [
+    {
+      "id": "w13-kadar-1",
+      "src": "data/prototipovi/poseta-w13/kadar-1.jpg",
+      "sha256": "4950997897ef2628a409cd6676f6be95ce5f14194d2b9029bdb406a1f00da284",
+      "width": 901,
+      "height": 1600,
+      "alt": {
+        "sr": "Zajednički sto odozgo: jelke od trake, crveni cvet, vrećica sa iks-oksom i lik devojčice, ruke za stolom u radu.",
+        "en": "The shared table from above: ribbon trees, a red flower, the noughts-and-crosses pouch and the girl figure, hands at work around the table."
+      },
+      "caption": {
+        "sr": "Zajednički sto sa radovima časa.",
+        "en": "The shared table with the class works."
+      },
+      "sourceId": "teacher-2026-12-25-poseta"
+    },
+    {
+      "id": "w13-kadar-2",
+      "src": "data/prototipovi/poseta-w13/kadar-2.jpg",
+      "sha256": "96987b0495d5021a22b5df4b5c9dbd3945db6a8e0997cb19a1c0eae9ac2ad4d9",
+      "width": 901,
+      "height": 1600,
+      "alt": {
+        "sr": "Radovi na stolu: jelke od zelene trake, crveni cvetovi, kalemovi konca i lik devojčice sa komadićima tkanine u ruci.",
+        "en": "Works on the table: green ribbon trees, red flowers, cones of thread and the girl figure with fabric scraps in a hand."
+      },
+      "caption": {
+        "sr": "Jelke, cveće i lik devojčice.",
+        "en": "Trees, flowers and the girl figure."
+      },
+      "sourceId": "teacher-2026-12-25-poseta"
+    },
+    {
+      "id": "w13-kadar-3",
+      "src": "data/prototipovi/poseta-w13/kadar-3.jpg",
+      "sha256": "a288664c950adfcb7eb627ba882708fe9f8425c9822f021119b8a5d41c38c352",
+      "width": 901,
+      "height": 1600,
+      "alt": {
+        "sr": "Upaljena lampa među jelkama i crvenim cvećem; ruke dodaju traku na abažur.",
+        "en": "The lit lamp among the trees and red flowers; hands add a strip to the shade."
+      },
+      "caption": {
+        "sr": "Lampa među radovima.",
+        "en": "The lamp among the works."
+      },
+      "sourceId": "teacher-2026-12-25-poseta"
+    },
+    {
+      "id": "w13-kadar-4",
+      "src": "data/prototipovi/poseta-w13/kadar-4.jpg",
+      "sha256": "333489024f3d4e3bec35685da9debb96b5fdd6cf341f141b929e338aa524a442",
+      "width": 901,
+      "height": 1600,
+      "alt": {
+        "sr": "Ruke nižu drvene perle na žicu za stolom.",
+        "en": "Hands thread wooden beads onto a wire at the table."
+      },
+      "caption": {
+        "sr": "Nizanje perli.",
+        "en": "Threading beads."
+      },
+      "sourceId": "teacher-2026-12-25-poseta"
+    }
+  ],
+  "findings": []
+}

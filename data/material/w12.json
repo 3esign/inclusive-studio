@@ -1,0 +1,95 @@
+{
+  "format": "inclusive-studio-material",
+  "version": 1,
+  "n": 12,
+  "state": "published",
+  "updated": "2026-12-24",
+  "title": { "en": "Find the way without seeing the sign", "sr": "Nađi put bez gledanja u znak" },
+  "date": "2026-12-18",
+  "dateStatus": "confirmed",
+  "aim": {
+    "en": "You can design building interiors, vertical links, accessible toilets, and tactile/acoustic orientation that guides users without relying on visual text boards (ISO 21542).",
+    "sr": "Umeš da projektuješ unutrašnjost objekta, vertikalne veze, pristupačne toalete i taktilno/akustičko vođenje koje vodi korisnike bez oslanjanja na vizuelne table (ISO 21542)."
+  },
+  "bring": [
+    { "en": "Building floor plans at 1:100, door and sanitary schedules, tracing overlay.", "sr": "Osnove objekta 1:100, šeme vrata i sanitarnih čvorova, paus folija." }
+  ],
+  "blocks": [
+    {
+      "kind": "heading",
+      "text": {
+        "sr": "Zapisano posle časa — 18.12.2026.",
+        "en": "Recorded after class — 18 December 2026"
+      }
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "sr": "Nastavljen je rad na reciklaži tekstila, uz šestu posetu udruženju „Živimo zajedno”. Zavedeno je 15 prisustava; 14 radova je fotografisano u 14 galerija (40 fotografija), većina u rukama za stolom.",
+          "en": "Work on textile recycling continued, alongside the sixth visit to the “Živimo zajedno” association. 15 attendances are recorded; 14 works were photographed in 14 galleries (40 photographs), most of them in hands at the table."
+        },
+        {
+          "sr": "Svaki fotografisani rad otvara sopstvenu galeriju i povezan je sa studentskim dosijeom u Dnevniku.",
+          "en": "Each photographed work opens its own gallery and is linked to the student’s record in the Journal."
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "href": "cas-12.html",
+      "text": {
+        "sr": "Nedelja 12 — reciklaža tekstila u udruženju: 14 radova u 14 galerija (40 fotografija)",
+        "en": "Week 12 — textile recycling at the association: 14 works in 14 galleries (40 photographs)"
+      }
+    },
+    {
+      "kind": "link",
+      "href": "poseta-w12.html",
+      "text": {
+        "sr": "Poseta udruženju 18.12.2026 — četiri fotografije zajedničkog stola",
+        "en": "Association visit on 18 December 2026 — four photographs of the shared table"
+      }
+    },
+    {
+      "kind": "heading",
+      "text": { "en": "Multisensory wayfinding and spatial anatomy", "sr": "Višečulno vođenje i prostorna anatomija" }
+    },
+    {
+      "kind": "text",
+      "text": {
+        "en": "Wayfinding relies on materials, acoustic reverberation, tactile flooring, lighting contrasts, and air circulation. We detail entrance lobbies, accessible sanitary cabins (min 150 × 150 cm clear turning zone), and stair/lift cores.",
+        "sr": "Orijentacija u prostoru oslanja se na materijale, akustiku, taktilne površine, kontraste osvetljenja i strujanje vazduha. Detaljno rešavamo ulazni hol, pristupačnu sanitarnu kabinu (krug okretanja 150 cm) i stepenišno-liftovsko jezgro."
+      }
+    },
+    { "kind": "exercise", "ref": "wayfinding-without-sight" },
+    { "kind": "lab", "ref": "prekidač" },
+    {
+      "kind": "decision",
+      "text": {
+        "en": "Verify that every doorway on the primary circulation route provides at least 80 cm (preferably 90 cm) clear passage without threshold snags.",
+        "sr": "Potvrditi da svaki otvor na primarnoj komunikaciji nudi najmanje 80 cm (preporučeno 90 cm) čiste širine bez zapinjanja o prag."
+      }
+    }
+  ],
+  "revizije": [
+    {
+      "v": 1,
+      "datum": "2026-12-18",
+      "izvor": "Profesor predmeta, 18.12.2026. (zapisi 15 prisustava i 38 fotografija dvanaestog časa).",
+      "sta": {
+        "sr": "Nedelja 12 je održana 18.12.2026, uz posetu udruženju; zavedeno je 15 prisustava i 13 fotografisanih radova iz reciklaže tekstila u 13 galerija (38 fotografija). Pripremljeni blokovi ostaju na strani, ispod zapisa sa časa.",
+        "en": "Week 12 was held on 18 December 2026, alongside an association visit; 15 attendances and 13 photographed textile-recycling works in 13 galleries (38 photographs) are recorded. The prepared blocks remain on the page, below the record of the class."
+      }
+    },
+    {
+      "v": 2,
+      "datum": "2026-12-24",
+      "izvor": "Profesor predmeta, 23.12.2026. (predaje mejlom 24.10–21.12.2026, prihvaćene u galerije 24.12.2026).",
+      "sta": {
+        "sr": "Dopunjen je presek dvanaestog časa predajom mejlom od 21.12, posle časa: tabla sa obojenim valjcima i štapićima i torbica od karirane tkanine — 14 radova u 14 galerija (40 fotografija).",
+        "en": "Updated the twelfth-class record with an e-mail submission of 21 Dec, after the class: a board with coloured cylinders and sticks and a checked-fabric pouch — 14 works in 14 galleries (40 photographs)."
+      }
+    }
+  ]
+}

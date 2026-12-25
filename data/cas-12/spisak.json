@@ -1,0 +1,229 @@
+{
+  "schema": "course-class-list/v1",
+  "id": "cas-12-radovi-2026-12-18",
+  "cas": "cas-w12",
+  "odrzan": "2026-12-18",
+  "nedelja": 12,
+  "redni": {
+    "sr": "dvanaesti čas",
+    "en": "twelfth class"
+  },
+  "naslov": {
+    "sr": "Dvanaesti čas — reciklaža tekstila u udruženju.",
+    "en": "Twelfth class — textile recycling at the association."
+  },
+  "lede": {
+    "sr": "Petnaest zavedenih prisustava. 14 radova je fotografisano (40 fotografija) — pločice za provlačenje traka, podloga sa petljama za prste, rukavica, jelka od pletenice, zakrpa na džinsu, slagalica od filca, jastuk od čvorova, flis sa resama, digitalni alat za tkaninu, ptice od pompona, pletenica, tabla sa džepovima i figura sa odećom od tkanine, većina u rukama za stolom, a mejlom posle časa tabla sa valjcima i torbica od karirane tkanine; 1 zapis je bez fotografije.",
+    "en": "Fifteen recorded attendances. 14 works were photographed (40 photographs) — threading tiles, a base with finger loops, a mitten, a braided tree, a patch on jeans, a felt puzzle, a knotted cushion, fringed fleece, a digital fabric tool, pompom birds, a braid, a board with pockets and a figure with fabric clothes, most of them in hands at the table, and by e-mail after the class a board with cylinders and a checked-fabric pouch; 1 entry has no photograph."
+  },
+  "source": {
+    "id": "teacher-2026-12-18-cas-12",
+    "recordedOn": "2026-12-18",
+    "description": {
+      "sr": "Profesorovi zapisi dvanaestog časa (18.12.2026), uneti na samom času kroz terenski prijemnik: 15 studenata (29 kartica), 13 fotografisanih radova i 2 zapisa bez fotografije. Od 100 kadrova sa časa objavljeno je 38; skoro isti uzastopni kadrovi, kadrovi sa licem i kadrovi sa rukom pisanim imenom ostali su samo u privatnom depou. Naziv rada upisan je samo gde odgovara istom radu sa ranijeg časa; naziv koji je prijemnik preuzeo iz drugog, ranijeg rada nije uzet.",
+      "en": "The professor’s records of the twelfth class (18 December 2026), entered during the class through the field receiver: 15 students (29 cards), 13 photographed works and 2 entries without a photograph. Of the 100 frames from the class, 38 are published; near-identical consecutive frames, frames showing a face and frames with a handwritten name stay only in the private archive. A work title is used only where it belongs to the same work from an earlier class; a title the receiver carried over from a different, earlier work was not taken."
+    }
+  },
+  "vezaneGalerije": true,
+  "napomena": {
+    "sr": "Svaki fotografisani zapis otvara stranicu svog rada; brojevi su brojevi fotografija po zapisu, ne ocene.",
+    "en": "Every photographed entry opens its work’s page; the numbers count photographs per entry, not grades."
+  },
+  "udruzenjeNalazi": [
+    {
+      "sr": "Kartice časa i kartice posete udruženju „Živimo zajedno” unete su istog prepodneva; radovi časa fotografisani su za istim stolovima za kojima su korisnici crtali kuće.",
+      "en": "The class cards and the cards of the visit to the “Živimo zajedno” association were entered on the same morning; the class works were photographed at the same tables where the users drew houses."
+    },
+    {
+      "sr": "Više radova je isprobano u rukama za stolom: pločice za provlačenje traka, petlje za prste, rukavica sa aplikacijama, namotavanje pletenice oko konusa i vezivanje čvorova i resa.",
+      "en": "Several works were tried in hands at the table: threading tiles, finger loops, the mitten with appliqués, winding a braid around a cone, and tying knots and fringes."
+    }
+  ],
+  "analizaUdruzenja": {
+    "sr": "Fotografije posete stoje na strani posete dvanaeste nedelje; ranije posete su u Dnevniku i na stranama poseta.",
+    "en": "The visit photographs stand on the week-twelve visit page; earlier visits are in the Journal and on the visit pages."
+  },
+  "radovi": [
+    {
+      "rb": 1,
+      "ime": "Hana Demiri",
+      "indeks": "22/24",
+      "rad": null,
+      "slike": 4,
+      "galerija": "w12-demiri",
+      "napomena": {
+        "sr": "tekstil: kartonski oblici — leptir, zvezda, cvet, srce i krug — sa rupama kroz koje se provlače trake iskorišćene trikotaže; isprobano u rukama za stolom, uz kartice sa crtežom oblika.",
+        "en": "textile: cardboard shapes — a butterfly, a star, a flower, a heart and a circle — with holes for threading strips of used jersey; tried in hands at the table, with cards showing each shape."
+      }
+    },
+    {
+      "rb": 2,
+      "ime": "Ksenija Kočić",
+      "indeks": "19/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w12-kocic",
+      "napomena": {
+        "sr": "tekstil: podloga od prugaste košuljne tkanine sa crvenim rebrastim obrubom i petljama od džinsa i trikotaže; petlje za prste isprobane na ruci, uz veliki oblik od sivog džinsa.",
+        "en": "textile: a base of striped shirting with red ribbed edging and loops of denim and jersey; the finger loops tried on a hand, alongside a large shape of grey denim."
+      }
+    },
+    {
+      "rb": 3,
+      "ime": "Katarina Petrović",
+      "indeks": "79/24",
+      "rad": "Rukavica",
+      "slike": 4,
+      "galerija": "w12-petrovic",
+      "napomena": {
+        "sr": "tekstil: nastavak rukavice u obliku srca sa časa 11 — delovi od trikotaže spojeni štipaljkama i vezicama, aplikacije od filca; dve rukavice isprobane na ruci.",
+        "en": "textile: the heart-shaped mitten from class 11 continued — jersey parts joined with pegs and ties, felt appliqués; two mittens tried on a hand."
+      }
+    },
+    {
+      "rb": 4,
+      "ime": "Lena Kovačić",
+      "indeks": "132/24",
+      "rad": null,
+      "slike": 4,
+      "galerija": "w12-kovacic",
+      "napomena": {
+        "sr": "tekstil: jelka od pletenice tekstilnih traka namotane na konus od aluminijumske folije, pričvršćene čičak trakom, sa crvenim pomponima; namotavanje u rukama za stolom.",
+        "en": "textile: a tree of a braid of fabric strips wound around a cone of aluminium foil, held with Velcro, with red pompoms; the winding done in hands at the table."
+      }
+    },
+    {
+      "rb": 5,
+      "ime": "Nataša Janjić",
+      "indeks": "152/24",
+      "rad": null,
+      "slike": 2,
+      "galerija": "w12-janjic",
+      "napomena": {
+        "sr": "tekstil: zakrpa od crne tkanine sa sitnim cvetnim dezenom, nabrana i našivena preko džepa starog džinsa.",
+        "en": "textile: a patch of black fabric with a small floral print, gathered and sewn over the pocket of old jeans."
+      }
+    },
+    {
+      "rb": 6,
+      "ime": "Teodora Todorić",
+      "indeks": "39/24",
+      "rad": "Slagalica Srbije",
+      "slike": 3,
+      "galerija": "w12-todoric",
+      "napomena": {
+        "sr": "tekstil: nastavak slagalice sa časova 9 i 11, sada izrađene — delovi od filca, džinsa i pepita sa dugmićima i čičak trakama na okrugloj ploči; slagana u rukama za stolom.",
+        "en": "textile: the puzzle from classes 9 and 11 continued, now made — pieces of felt, denim and houndstooth with buttons and Velcro tabs on a round board; assembled in hands at the table."
+      }
+    },
+    {
+      "rb": 7,
+      "ime": "Maša Marković",
+      "indeks": "121/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w12-markovic",
+      "napomena": {
+        "sr": "tekstil: jastuk od čvorova — plava i ružičasta tkanina isečena u resice, vezane trakama u čvorove; vezivanje u rukama za stolom.",
+        "en": "textile: a knotted cushion — blue and pink fabric cut into fringes, tied into knots with strips; the knotting done in hands at the table."
+      }
+    },
+    {
+      "rb": 8,
+      "ime": "Sanja Hornjaček",
+      "indeks": "74/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w12-hornjacek",
+      "napomena": {
+        "sr": "tekstil: dva sloja crnog flisa isečena u rese po obodu i vezana jedan za drugi; vezivanje u rukama za stolom.",
+        "en": "textile: two layers of black fleece cut into fringes along the edge and tied to each other; the tying done in hands at the table."
+      }
+    },
+    {
+      "rb": 9,
+      "ime": "Filip Maslovarić",
+      "indeks": "191/25",
+      "rad": null,
+      "slike": 2,
+      "galerija": "w12-maslovaric",
+      "napomena": {
+        "sr": "tekstil: digitalni alat na laptopu — kvadrat tkanine 48 × 48 cm sa linijama savijanja i štapićima od urolanih listova, uz prikaz mera.",
+        "en": "textile: a digital tool on a laptop — a 48 × 48 cm square of fabric with fold lines and sticks of rolled sheets, with a measurement view."
+      }
+    },
+    {
+      "rb": 10,
+      "ime": "Nikolina Pavković",
+      "indeks": "111/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w12-pavkovic",
+      "napomena": {
+        "sr": "tekstil: ptice od pompona vune sa očima, kljunovima i šalom od filca, i kapice od pređe; pomponi pravljeni na kartonskim prstenovima za stolom.",
+        "en": "textile: birds of wool pompoms with eyes, beaks and felt scarves, and yarn caps; the pompoms made on cardboard rings at the table."
+      }
+    },
+    {
+      "rb": 11,
+      "ime": "Iva Žunić",
+      "indeks": "110/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w12-zunic",
+      "napomena": {
+        "sr": "tekstil: pletenica od traka svetloplave, ružičaste i karirane tkanine, pletena za stolom do gotove petlje.",
+        "en": "textile: a braid of light-blue, pink and checked fabric strips, braided at the table into a finished loop."
+      }
+    },
+    {
+      "rb": 12,
+      "ime": "Imre Halas",
+      "indeks": "1/24",
+      "rad": null,
+      "slike": 2,
+      "galerija": "w12-halas",
+      "napomena": {
+        "sr": "tekstil: tabla od prugaste tamne tkanine sa džepovima izrezanim iz džinsa i somota i poljima od zelenog filca.",
+        "en": "textile: a board of dark striped fabric with pockets cut from jeans and corduroy and fields of green felt."
+      }
+    },
+    {
+      "rb": 13,
+      "ime": "Nikola Letica",
+      "indeks": "3/24",
+      "rad": null,
+      "slike": 2,
+      "napomena": {
+        "sr": "prisustvo zavedeno, bez fotografije na ovom času; mejlom 21.12, posle časa, stigli su igračka — tabla sa obojenim valjcima i štapićima — i torbica od karirane tkanine sa dugmetom; obe fotografije su u galeriji.",
+        "en": "attendance recorded, no photograph at this class; by e-mail on 21 Dec, after the class, came a toy — a board with coloured cylinders and sticks — and a pouch of checked fabric with a button; both photographs are in the gallery."
+      },
+      "galerija": "w12-letica"
+    },
+    {
+      "rb": 14,
+      "ime": "Nađa Stanić",
+      "indeks": "151/24",
+      "rad": null,
+      "slike": 0,
+      "napomena": {
+        "sr": "prisustvo zavedeno, bez fotografije na ovom času.",
+        "en": "attendance recorded, no photograph at this class."
+      },
+      "ceka": true
+    },
+    {
+      "rb": 15,
+      "ime": "Željana Kljajić",
+      "indeks": "159/24",
+      "rad": null,
+      "slike": 2,
+      "galerija": "w12-kljajic",
+      "napomena": {
+        "sr": "tekstil: predlog podloge za odevne komade — crtež figure na presavijenom listu sa džemperom od pletene tkanine i pantalonama od tkanine, uz list sa opisom koraka izrade.",
+        "en": "textile: a proposed base for garments — a figure drawn on a folded sheet with a jumper of knitted fabric and fabric trousers, with a sheet describing the making steps."
+      }
+    }
+  ],
+  "razjasni": []
+}

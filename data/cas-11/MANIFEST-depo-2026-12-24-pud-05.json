@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "at": "2026-12-24T00:03:24.080Z",
+  "source": "depo 2026-12-24-pud-05: mejl, prosleđeno 23.12.2026: dve predaje za čas 11 (poslate 17.12. i 21.12.) — modeli za 3D štampu, igračka i tekstil",
+  "cas": "11",
+  "depoId": "2026-12-24-pud-05",
+  "files": [
+    {
+      "file": "slike/12-filip-maslovaric/01.png",
+      "izvorFile": "raw/2/NtFheafXXU.png",
+      "rb": 12,
+      "sha256": "4cb4e9207184ecea0149c9ede24f2c04e721f4464a07adc4b9e0500b310392c0",
+      "bytes": 624442,
+      "mtime": "2026-12-23T22:56:05.039Z"
+    },
+    {
+      "file": "slike/12-filip-maslovaric/02.png",
+      "izvorFile": "raw/2/blender_0qpAk1Lvza.png",
+      "rb": 12,
+      "sha256": "5c6a59deaf3b44ffb640445bf20ea6472534643a87c3ccfbe9719d3750aec571",
+      "bytes": 678371,
+      "mtime": "2026-12-23T22:56:25.884Z"
+    },
+    {
+      "file": "slike/12-filip-maslovaric/03.png",
+      "izvorFile": "raw/2/blender_NLN0vJKON3.png",
+      "rb": 12,
+      "sha256": "468741b54319c5f6d2d7470b5aadec80cd8cb81d2ef908f878113a94a9e1721c",
+      "bytes": 777582,
+      "mtime": "2026-12-23T22:55:25.913Z"
+    },
+    {
+      "file": "slike/17-nikola-letica/01.jpeg",
+      "izvorFile": "raw/1/IMG_3906.jpeg",
+      "rb": 17,
+      "sha256": "ecffcbaa7961f08daf711c59233142b0a83ce11f7b1096af9dc68aa63c5edee6",
+      "bytes": 2037695,
+      "mtime": "2026-12-23T22:07:26.943Z"
+    },
+    {
+      "file": "slike/17-nikola-letica/02.jpeg",
+      "izvorFile": "raw/1/IMG_3907.jpeg",
+      "rb": 17,
+      "sha256": "66674f77f00b0911347459d8e68c2509cd5de42484398d396e073c64759c8a98",
+      "bytes": 2540462,
+      "mtime": "2026-12-23T22:07:25.817Z"
+    },
+    {
+      "file": "slike/12-filip-maslovaric/04.stl",
+      "izvorFile": "raw/Zvecka prototip 1.stl",
+      "rb": 12,
+      "sha256": "91be8cd485fde9f35ac08b8fe79136d87a739dbd4a0244737d493415df36e3d2",
+      "bytes": 6928684,
+      "mtime": "2026-12-23T22:49:37.502Z"
+    },
+    {
+      "file": "slike/12-filip-maslovaric/05.stl",
+      "izvorFile": "raw/zvecka 1 iz delova.stl",
+      "rb": 12,
+      "sha256": "7c627d61801d6bfc7db20c9deb09355b10ccb72f496f48f326353ffa5a399c54",
+      "bytes": 8734984,
+      "mtime": "2026-12-23T22:50:53.876Z"
+    },
+    {
+      "file": "slike/12-filip-maslovaric/06.stl",
+      "izvorFile": "raw/zvecka protopit 2.stl",
+      "rb": 12,
+      "sha256": "894eac24f496ae2032a0e83e077fc51f1451b97f451f936057e37c0b95fd2b6e",
+      "bytes": 8633084,
+      "mtime": "2026-12-23T22:50:52.728Z"
+    }
+  ]
+}

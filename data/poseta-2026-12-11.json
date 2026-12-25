@@ -1,0 +1,147 @@
+{
+  "schema": "course-visit/v1",
+  "id": "poseta-udruzenje-2026-12-11",
+  "week": 11,
+  "occurredOn": "2026-12-11",
+  "place": {
+    "sr": "Udruženje „Živimo zajedno”, Beograd",
+    "en": "The Živimo zajedno association, Belgrade"
+  },
+  "source": {
+    "id": "teacher-2026-12-11-poseta",
+    "recordedOn": "2026-12-11",
+    "description": {
+      "sr": "Četiri objavljene fotografije sa posete udruženju „Živimo zajedno” (11.12.2026), unete kroz terenski prijemnik u četiri kartice posete (šest fotografija i jedan snimak). Dva uzastopna skoro ista kadra ostala su samo u privatnom depou, kao i snimak. Spisak studenata je spisak zavedenih na jedanaestom času, čiji su radovi fotografisani u istom prostoru; poseban spisak prisutnih na poseti nije unet.",
+      "en": "Four published photographs from the visit to the “Živimo zajedno” association (11 December 2026), entered through the field receiver on four visit cards (six photographs and one video). Two consecutive near-identical frames stay only in the private archive, as does the video. The student list is the list recorded at the eleventh class, whose works were photographed in the same room; a separate attendance list for the visit was not entered."
+    }
+  },
+  "participants": [
+    {
+      "name": "Katarina Petrović",
+      "studentNumber": "79/24"
+    },
+    {
+      "name": "Katarina Ušjak",
+      "studentNumber": "86/24"
+    },
+    {
+      "name": "Teodora Todorić",
+      "studentNumber": "39/24"
+    },
+    {
+      "name": "Mihailo Maksimović",
+      "studentNumber": "68/24"
+    },
+    {
+      "name": "Luka Stanišić",
+      "studentNumber": "44/24"
+    },
+    {
+      "name": "Ivana Simić",
+      "studentNumber": "141/24"
+    },
+    {
+      "name": "Sanja Hornjaček",
+      "studentNumber": "74/24"
+    },
+    {
+      "name": "Lena Kovačić",
+      "studentNumber": "132/24"
+    },
+    {
+      "name": "Vanja Pejić",
+      "studentNumber": "194/25"
+    },
+    {
+      "name": "Tijana Velemir",
+      "studentNumber": "51/24"
+    },
+    {
+      "name": "Vasilije Jovanović",
+      "studentNumber": "115/24"
+    },
+    {
+      "name": "Filip Maslovarić",
+      "studentNumber": "191/25"
+    },
+    {
+      "name": "Nađa Lutkić",
+      "studentNumber": "34/24"
+    },
+    {
+      "name": "Ema Đokić",
+      "studentNumber": "21/24"
+    }
+  ],
+  "summary": {
+    "sr": "Peta poseta udruženju, petak 11.12.2026, za istim stolovima na kojima su studenti radili jedanaesti čas. Na četiri fotografije: zajednička igra kartama, velika slagalica koju se slaže sa obe strane stola i jelka od kićanke i pompona. Konus prediva iz reciklaže tekstila stoji na sredini stola.",
+    "en": "The fifth association visit, Friday 11 December 2026, at the same tables where the students worked during the eleventh class. Across four photographs: a shared card game, a large jigsaw assembled from both sides of the table, and a tree of tinsel and pompoms. A yarn cone from the textile-recycling work stands in the middle of the table."
+  },
+  "photos": [
+    {
+      "id": "w11-kadar-1",
+      "src": "data/prototipovi/poseta-w11/kadar-1.jpg",
+      "sha256": "3480bdc0cefe39444f783493738def5e885be3c3fa3693b6c3990ef1fe5b3c5d",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "sr": "Za spojenim stolovima studenti i korisnici drže karte za igru; na sredini stola stoji konus svetloplavog prediva, desno leže delovi slagalice i telefon.",
+        "en": "At the joined tables students and users hold playing cards; a cone of light-blue yarn stands in the middle of the table, jigsaw pieces and a phone lie to the right."
+      },
+      "caption": {
+        "sr": "Igra kartama za zajedničkim stolom; konus prediva na sredini.",
+        "en": "A card game at the shared table; a yarn cone in the middle."
+      },
+      "sourceId": "teacher-2026-12-11-poseta"
+    },
+    {
+      "id": "w11-kadar-2",
+      "src": "data/prototipovi/poseta-w11/kadar-2.jpg",
+      "sha256": "f1394cd42ba19bc180a052e2254096540a5b5d5b676a62f8f40cacaa5e111c7e",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "sr": "Širi kadar istog stola: šest ljudi drži karte, na stolu gomila odigranih karata, gumica, konus prediva i složeni delovi slagalice.",
+        "en": "A wider frame of the same table: six people hold cards; on the table a pile of played cards, a rubber band, the yarn cone and stacked jigsaw pieces."
+      },
+      "caption": {
+        "sr": "Ceo sto u igri.",
+        "en": "The whole table in play."
+      },
+      "sourceId": "teacher-2026-12-11-poseta"
+    },
+    {
+      "id": "w11-kadar-3",
+      "src": "data/prototipovi/poseta-w11/kadar-3.jpg",
+      "sha256": "4a15030d80af6780ca2fdb2d6d8820af4d6c78ebadfa32c16166c26dc974b0c1",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "sr": "Pogled odozgo na dva stola: levo se igra kartama, desno se slaže velika slagalica; ruke sa obe strane stola posežu ka delovima.",
+        "en": "A view from above of two tables: cards are played on the left, a large jigsaw is assembled on the right; hands from both sides of the table reach for pieces."
+      },
+      "caption": {
+        "sr": "Dva stola: karte i velika slagalica.",
+        "en": "Two tables: cards and a large jigsaw."
+      },
+      "sourceId": "teacher-2026-12-11-poseta"
+    },
+    {
+      "id": "w11-kadar-4",
+      "src": "data/prototipovi/poseta-w11/kadar-4.jpg",
+      "sha256": "12d69521b4a3408b7ecf6dd21096ef5c558360b794beb521d8c6564c642cb47a",
+      "width": 900,
+      "height": 1600,
+      "alt": {
+        "sr": "Na stolu stoji jelka od zlatne kićanke sa crvenom mašnom i šarenim pomponima; pored nje delovi slagalice i kesica pompona.",
+        "en": "A tree of gold tinsel with a red bow and colourful pompoms stands on the table; next to it jigsaw pieces and a bag of pompoms."
+      },
+      "caption": {
+        "sr": "Jelka od kićanke i pompona.",
+        "en": "A tree of tinsel and pompoms."
+      },
+      "sourceId": "teacher-2026-12-11-poseta"
+    }
+  ],
+  "findings": []
+}

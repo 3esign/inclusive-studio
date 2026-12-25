@@ -1,0 +1,151 @@
+{
+  "schema": "course-visit/v1",
+  "id": "poseta-udruzenje-2026-12-18",
+  "week": 12,
+  "occurredOn": "2026-12-18",
+  "place": {
+    "sr": "Udruženje „Živimo zajedno”, Beograd",
+    "en": "The Živimo zajedno association, Belgrade"
+  },
+  "source": {
+    "id": "teacher-2026-12-18-poseta",
+    "recordedOn": "2026-12-18",
+    "description": {
+      "sr": "Četiri objavljene fotografije sa posete udruženju „Živimo zajedno” (18.12.2026), unete kroz terenski prijemnik u pet kartica posete (devet fotografija). Kadrovi sa licima korisnika i skoro isti uzastopni kadrovi ostali su samo u privatnom depou. Spisak studenata je spisak zavedenih na dvanaestom času, čiji su radovi fotografisani u istom prostoru; poseban spisak prisutnih na poseti nije unet.",
+      "en": "Four published photographs from the visit to the “Živimo zajedno” association (18 December 2026), entered through the field receiver on five visit cards (nine photographs). Frames showing users’ faces and near-identical consecutive frames stay only in the private archive. The student list is the list recorded at the twelfth class, whose works were photographed in the same room; a separate attendance list for the visit was not entered."
+    }
+  },
+  "participants": [
+    {
+      "name": "Hana Demiri",
+      "studentNumber": "22/24"
+    },
+    {
+      "name": "Ksenija Kočić",
+      "studentNumber": "19/24"
+    },
+    {
+      "name": "Katarina Petrović",
+      "studentNumber": "79/24"
+    },
+    {
+      "name": "Lena Kovačić",
+      "studentNumber": "132/24"
+    },
+    {
+      "name": "Nataša Janjić",
+      "studentNumber": "152/24"
+    },
+    {
+      "name": "Teodora Todorić",
+      "studentNumber": "39/24"
+    },
+    {
+      "name": "Maša Marković",
+      "studentNumber": "121/24"
+    },
+    {
+      "name": "Sanja Hornjaček",
+      "studentNumber": "74/24"
+    },
+    {
+      "name": "Filip Maslovarić",
+      "studentNumber": "191/25"
+    },
+    {
+      "name": "Nikolina Pavković",
+      "studentNumber": "111/24"
+    },
+    {
+      "name": "Iva Žunić",
+      "studentNumber": "110/24"
+    },
+    {
+      "name": "Imre Halas",
+      "studentNumber": "1/24"
+    },
+    {
+      "name": "Nikola Letica",
+      "studentNumber": "3/24"
+    },
+    {
+      "name": "Nađa Stanić",
+      "studentNumber": "151/24"
+    },
+    {
+      "name": "Željana Kljajić",
+      "studentNumber": "159/24"
+    }
+  ],
+  "summary": {
+    "sr": "Šesta poseta udruženju, petak 18.12.2026, za istim stolovima na kojima su studenti radili dvanaesti čas. Na četiri fotografije: korisnici crtaju i boje kuće olovkom i bojicama, a na kraju dana radovi od tekstila — flis sa resama i trikotaža vezana u čvorove — stoje složeni na jednom stolu.",
+    "en": "The sixth association visit, Friday 18 December 2026, at the same tables where the students worked during the twelfth class. Across four photographs: users draw and colour houses in pencil and crayon, and at the end of the day the textile works — fringed fleece and jersey tied into knots — lie gathered on one table."
+  },
+  "photos": [
+    {
+      "id": "w12-kadar-1",
+      "src": "data/prototipovi/poseta-w12/kadar-1.jpg",
+      "sha256": "a4bb089c06171efe1899563280f6058c8a331e17d08e661f1a80f2d8d5fb2bc3",
+      "width": 901,
+      "height": 1600,
+      "alt": {
+        "sr": "Na stolu crteži kuće olovkom; ruka pridržava list, pored su bojice i telefon.",
+        "en": "Pencil drawings of a house on the table; a hand holds the sheet, crayons and a phone beside it."
+      },
+      "caption": {
+        "sr": "Crtanje kuće za zajedničkim stolom.",
+        "en": "Drawing a house at the shared table."
+      },
+      "sourceId": "teacher-2026-12-18-poseta"
+    },
+    {
+      "id": "w12-kadar-2",
+      "src": "data/prototipovi/poseta-w12/kadar-2.jpg",
+      "sha256": "67c4b71bfcf086306ff0db3828b41d734e1328e1c521bf86b3350245a9964228",
+      "width": 901,
+      "height": 1600,
+      "alt": {
+        "sr": "Ruka boji krov kuće narandžastom bojicom.",
+        "en": "A hand colours a house roof with an orange crayon."
+      },
+      "caption": {
+        "sr": "Bojenje krova.",
+        "en": "Colouring the roof."
+      },
+      "sourceId": "teacher-2026-12-18-poseta"
+    },
+    {
+      "id": "w12-kadar-3",
+      "src": "data/prototipovi/poseta-w12/kadar-3.jpg",
+      "sha256": "f0ab303b1f0eb7d628b5f59dd2f97b155cf2300627414f4cde048783106a8f3b",
+      "width": 901,
+      "height": 1600,
+      "alt": {
+        "sr": "Crtež kuće plavom bojicom: krov sa crepovima, prozori i stepenice.",
+        "en": "A house drawn in blue crayon: a tiled roof, windows and steps."
+      },
+      "caption": {
+        "sr": "Kuća u plavoj liniji.",
+        "en": "A house in blue line."
+      },
+      "sourceId": "teacher-2026-12-18-poseta"
+    },
+    {
+      "id": "w12-kadar-4",
+      "src": "data/prototipovi/poseta-w12/kadar-4.jpg",
+      "sha256": "b0bd6f958c9e6019f2842bb63508e3fc969a847e69353ef216c81e7321a44aa3",
+      "width": 901,
+      "height": 1600,
+      "alt": {
+        "sr": "Na kraju dana radovi od tekstila na jednom stolu — crni flis sa resama, ružičasta i plava trikotaža vezana u čvorove i prugasta tkanina.",
+        "en": "At the end of the day the textile works on one table — black fleece with fringes, pink and blue jersey tied into knots, and striped fabric."
+      },
+      "caption": {
+        "sr": "Radovi dana na jednom stolu.",
+        "en": "The day’s works on one table."
+      },
+      "sourceId": "teacher-2026-12-18-poseta"
+    }
+  ],
+  "findings": []
+}

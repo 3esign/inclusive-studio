@@ -1,0 +1,466 @@
+{
+  "schema": "course-class-list/v1",
+  "id": "cas-13-radovi-2026-12-25",
+  "cas": "cas-w13",
+  "odrzan": "2026-12-25",
+  "nedelja": 13,
+  "redni": {
+    "sr": "trinaesti čas",
+    "en": "thirteenth class"
+  },
+  "naslov": {
+    "sr": "Trinaesti čas — reciklaža tekstila u udruženju.",
+    "en": "Thirteenth class — textile recycling at the association."
+  },
+  "lede": {
+    "sr": "Trideset četiri zavedena prisustva. 28 radova je fotografisano (73 fotografije) — vrećica, ukrašene farmerke, tabla sa dugmićima, cvetovi od tkanine, sat od džinsa, zvezde, iks-oks na vrećici, pletenice, sneško od čarape, kartonski oblici za provlačenje, krug od džinsa sa lopticom, tabla sa putevima, vrećica sa pertlama, podloga od traka, digitalni simulator, vrećice od tkanine, šivena čarapa, lopta od gaze, crvena tkanina u radu, rukavica, jelke od trake, karirane trake, ram za tkanje, daska za pletenje, masa u kalupu, kutija sa travom, lik devojčice od tkanine i lampa, većina u rukama za stolom; 6 zapisa je bez fotografije.",
+    "en": "Thirty-four recorded attendances. 28 works were photographed (73 photographs) — a pouch, decorated jeans, a button board, fabric flowers, a denim clock, stars, noughts and crosses on a pouch, braids, a sock snowman, cardboard threading shapes, a denim circle with a ball, a board with roads, a pouch with laces, a mat of strips, a digital simulator, fabric pouches, a sewn sock, a gauze ball, red fabric in progress, a mitten, ribbon trees, checked strips, a weaving frame, a braiding board, pulp in a mould, a box with grass, a girl figure dressed in fabric and a lamp, most of them in hands at the table; 6 entries have no photograph."
+  },
+  "source": {
+    "id": "teacher-2026-12-25-cas-13",
+    "recordedOn": "2026-12-25",
+    "description": {
+      "sr": "Profesorovi zapisi trinaestog časa (25.12.2026), uneti na samom času kroz terenski prijemnik: 34 studenta (35 kartica), 28 fotografisanih radova i 6 zapisa bez fotografije. Od 108 kadrova sa časa (104 fotografije i 4 videa) objavljeno je 73; skoro isti uzastopni kadrovi, kadrovi sa licem, videi i drugi rad sa iste kartice ostali su samo u privatnom depou. Naziv rada upisan je samo gde ga kadar potvrđuje ili gde je isti rad sa ranijeg časa; naziv koji je prijemnik preuzeo iz drugog, ranijeg rada nije uzet.",
+      "en": "The professor’s records of the thirteenth class (25 December 2026), entered during the class through the field receiver: 34 students (35 cards), 28 photographed works and 6 entries without a photograph. Of the 108 frames from the class (104 photographs and 4 videos), 73 are published; near-identical consecutive frames, frames showing a face, the videos and a second work from the same card stay only in the private archive. A work title is used only where the frame confirms it or where it is the same work from an earlier class; a title the receiver carried over from a different, earlier work was not taken."
+    }
+  },
+  "vezaneGalerije": true,
+  "napomena": {
+    "sr": "Svaki fotografisani zapis otvara stranicu svog rada; brojevi su brojevi fotografija po zapisu, ne ocene.",
+    "en": "Every photographed entry opens its work’s page; the numbers count photographs per entry, not grades."
+  },
+  "udruzenjeNalazi": [
+    {
+      "sr": "Kartice časa i dve kartice posete udruženju „Živimo zajedno” unete su istog dana; više radova časa stoji i na fotografijama zajedničkog stola posete — jelke, cveće, vrećica sa iks-oksom, lik devojčice i lampa.",
+      "en": "The class cards and the two cards of the visit to the “Živimo zajedno” association were entered on the same day; several class works also appear in the photographs of the shared visit table — the trees, the flowers, the noughts-and-crosses pouch, the girl figure and the lamp."
+    },
+    {
+      "sr": "Više radova je isprobano u rukama: kopčanje dugmića, provlačenje pertle i trake, igra sa lopticom na krugu od džinsa, pletenje na dasci i oblačenje lika komadićima tkanine.",
+      "en": "Several works were tried in hands: buttoning, threading a lace and a ribbon, the ball game on the denim circle, braiding on the board and dressing the figure in fabric scraps."
+    }
+  ],
+  "analizaUdruzenja": {
+    "sr": "Fotografije posete stoje na strani posete trinaeste nedelje; ranije posete su u Dnevniku i na stranama poseta.",
+    "en": "The visit photographs stand on the week-thirteen visit page; earlier visits are in the Journal and on the visit pages."
+  },
+  "radovi": [
+    {
+      "rb": 1,
+      "ime": "Teodora Todorić",
+      "indeks": "39/24",
+      "rad": null,
+      "slike": 1,
+      "galerija": "w13-todoric",
+      "napomena": {
+        "sr": "tekstil: platnena vrećica od sivo-smeđe tkanine, vezana trakom crno-bele šare.",
+        "en": "textile: a cloth pouch of grey-brown fabric, tied with a black-and-white patterned strip."
+      }
+    },
+    {
+      "rb": 2,
+      "ime": "Teodora Radojičić",
+      "indeks": "72/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-radojicic",
+      "napomena": {
+        "sr": "tekstil: ukrašavanje starih farmerki — srebrna traka i traka sa šljokicama prišivaju se uz džep i šav; uz materijal drvene perle i pomponi.",
+        "en": "textile: decorating old jeans — a silver ribbon and a sequin strip are sewn along the pocket and the seam; wooden beads and pompoms with the material."
+      }
+    },
+    {
+      "rb": 3,
+      "ime": "Uroš Pavlović",
+      "indeks": "35/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-pavlovic",
+      "napomena": {
+        "sr": "tekstil: tabla od plave tkanine sa aplikacijama od bordo i tačkaste trikotaže i belim dugmićima za kopčanje; isprobano prstima.",
+        "en": "textile: a blue fabric board with appliqués of burgundy and dotted jersey and white buttons to fasten; tried with the fingers."
+      }
+    },
+    {
+      "rb": 4,
+      "ime": "Sara Janjić",
+      "indeks": "4/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-janjic",
+      "napomena": {
+        "sr": "tekstil: cvetovi od tkanine i trikotaže namotani na štapić, uz list o buketima od recikliranog tekstila.",
+        "en": "textile: flowers of fabric and jersey wound on a stick, with a sheet on bouquets of recycled textile."
+      }
+    },
+    {
+      "rb": 5,
+      "ime": "Ognjen Mijaljević",
+      "indeks": "25/24",
+      "rad": "Teksatko",
+      "slike": 2,
+      "galerija": "w13-mijaljevic",
+      "napomena": {
+        "sr": "tekstil: sat od džinsa „Teksatko” — brojevi na krugovima od tkanine, kazaljke od filca na dugmetu, uz list sa naslovom; naziv je onaj ispisan na listu u kadru.",
+        "en": "textile: the denim clock “Teksatko” — numbers on fabric circles, felt hands on a button, with a titled sheet; the title is the one written on the sheet in the frame."
+      }
+    },
+    {
+      "rb": 6,
+      "ime": "Đurđa Petković",
+      "indeks": "76/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-petkovic",
+      "napomena": {
+        "sr": "tekstil: zvezde od tkanine — siva zvezda uz džins sa cvetnim otiskom i mekana zvezda od bele pletene tkanine sa priveskom.",
+        "en": "textile: fabric stars — a grey star beside floral-print denim and a soft star of white knitted fabric with a key ring."
+      }
+    },
+    {
+      "rb": 7,
+      "ime": "Davidović Anđelija",
+      "indeks": "99/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-davidovic",
+      "napomena": {
+        "sr": "tekstil: iks-oks na beloj pletenoj vrećici — mreža od sivih traka i figure X i O od džinsa.",
+        "en": "textile: noughts and crosses on a white knitted pouch — a grid of grey strips and X and O pieces of denim."
+      }
+    },
+    {
+      "rb": 8,
+      "ime": "Anđela Cvetković",
+      "indeks": "125/24",
+      "rad": null,
+      "slike": 2,
+      "galerija": "w13-cvetkovic",
+      "napomena": {
+        "sr": "tekstil: pletenica od traka bele, crvene i žutozelene trikotaže.",
+        "en": "textile: a braid of white, red and lime jersey strips."
+      }
+    },
+    {
+      "rb": 9,
+      "ime": "Boris Vulićević",
+      "indeks": "63/24",
+      "rad": null,
+      "slike": 1,
+      "galerija": "w13-vulicevic",
+      "napomena": {
+        "sr": "tekstil: sneško od bele čarape sa kapom i crvenim šalom.",
+        "en": "textile: a snowman made from a white sock, with a hat and a red scarf."
+      }
+    },
+    {
+      "rb": 10,
+      "ime": "Hana Demiri",
+      "indeks": "22/24",
+      "rad": null,
+      "slike": 2,
+      "galerija": "w13-demiri",
+      "napomena": {
+        "sr": "tekstil: kartonsko srce i zvezda sa rupama za provlačenje.",
+        "en": "textile: a cardboard heart and star with holes for threading."
+      }
+    },
+    {
+      "rb": 11,
+      "ime": "Ksenija Kočić",
+      "indeks": "19/24",
+      "rad": null,
+      "slike": 2,
+      "galerija": "w13-kocic",
+      "napomena": {
+        "sr": "tekstil: krug od džinsa sa belim trakama po obodu i lopticom koja se kotrlja kad više ruku zateže trake.",
+        "en": "textile: a denim circle with white strips around its edge and a ball that rolls when several hands pull the strips."
+      }
+    },
+    {
+      "rb": 12,
+      "ime": "Aleksa Tašković",
+      "indeks": "36/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-taskovic",
+      "napomena": {
+        "sr": "tekstil: siva tabla sa ukrštenim putevima od crne trake i kućicama od tkanine i vunice.",
+        "en": "textile: a grey board with crossing roads of black tape and little houses of fabric and wool."
+      }
+    },
+    {
+      "rb": 13,
+      "ime": "Iva Mijanović",
+      "indeks": "28/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-mijanovic",
+      "napomena": {
+        "sr": "tekstil: vrećica od prugaste tkanine sa crnim pertlama za provlačenje kroz proreze.",
+        "en": "textile: a striped fabric pouch with black laces to thread through slits."
+      }
+    },
+    {
+      "rb": 14,
+      "ime": "Iva Žunić",
+      "indeks": "110/24",
+      "rad": null,
+      "slike": 2,
+      "galerija": "w13-zunic",
+      "napomena": {
+        "sr": "tekstil: vezivanje čvorova na traci tkanine i okrugla podloga pletena od traka.",
+        "en": "textile: tying knots on a fabric strip and a round mat braided from strips."
+      }
+    },
+    {
+      "rb": 15,
+      "ime": "Nikolina Pavković",
+      "indeks": "111/24",
+      "rad": null,
+      "slike": 0,
+      "napomena": {
+        "sr": "prisustvo zavedeno, bez fotografije na ovom času.",
+        "en": "attendance recorded, no photograph at this class."
+      },
+      "ceka": true
+    },
+    {
+      "rb": 16,
+      "ime": "Ana Rangelov",
+      "indeks": "149/24",
+      "rad": null,
+      "slike": 0,
+      "napomena": {
+        "sr": "prisustvo zavedeno, bez fotografije na ovom času.",
+        "en": "attendance recorded, no photograph at this class."
+      },
+      "ceka": true
+    },
+    {
+      "rb": 17,
+      "ime": "Anđela Mićković",
+      "indeks": "37/24",
+      "rad": null,
+      "slike": 0,
+      "napomena": {
+        "sr": "prisustvo zavedeno, bez fotografije na ovom času.",
+        "en": "attendance recorded, no photograph at this class."
+      },
+      "ceka": true
+    },
+    {
+      "rb": 18,
+      "ime": "Anastasija Zdravković",
+      "indeks": "119/24",
+      "rad": null,
+      "slike": 0,
+      "napomena": {
+        "sr": "prisustvo zavedeno, bez fotografije na ovom času.",
+        "en": "attendance recorded, no photograph at this class."
+      },
+      "ceka": true
+    },
+    {
+      "rb": 19,
+      "ime": "Milica Jovanović",
+      "indeks": "24/24",
+      "rad": null,
+      "slike": 0,
+      "napomena": {
+        "sr": "prisustvo zavedeno, bez fotografije na ovom času.",
+        "en": "attendance recorded, no photograph at this class."
+      },
+      "ceka": true
+    },
+    {
+      "rb": 20,
+      "ime": "Nikola Pajić",
+      "indeks": "49/24",
+      "rad": "Hydro-Felt",
+      "slike": 2,
+      "galerija": "w13-pajic",
+      "napomena": {
+        "sr": "tekstil: digitalni simulator plutajuće ploče od filca sa biljkama, na laptopu — 3D prikaz i klizači parametara.",
+        "en": "textile: a digital simulator of a floating felt mat with plants, on a laptop — a 3D view and parameter sliders."
+      }
+    },
+    {
+      "rb": 21,
+      "ime": "Mina Kostić",
+      "indeks": null,
+      "rad": null,
+      "slike": 0,
+      "razjasni": "kostic-indeks",
+      "napomena": {
+        "sr": "prisustvo zavedeno, bez fotografije na ovom času; na kartici je indeks upisan kao „113” bez godine upisa.",
+        "en": "attendance recorded, no photograph at this class; the card gives the index number as “113” without the enrolment year."
+      },
+      "ceka": true
+    },
+    {
+      "rb": 22,
+      "ime": "Nađa Lutkić",
+      "indeks": "34/24",
+      "rad": "Vrećice sa lavandom",
+      "slike": 4,
+      "galerija": "w13-lutkic",
+      "napomena": {
+        "sr": "tekstil: vrećice od bele tkanine i najlon-čarape, punjene i vezane vrpcom; kroj u krugu.",
+        "en": "textile: pouches of white fabric and nylon stocking, filled and tied with a cord; cut from a circle."
+      }
+    },
+    {
+      "rb": 23,
+      "ime": "Vanja Pejić",
+      "indeks": "194/25",
+      "rad": null,
+      "slike": 2,
+      "galerija": "w13-pejic",
+      "napomena": {
+        "sr": "tekstil: šivenje čarape sa tačkicama; taktilna pločica sa druge kartice ostaje samo u privatnom depou.",
+        "en": "textile: sewing a dotted sock; the tactile tile from a second card stays only in the private archive."
+      }
+    },
+    {
+      "rb": 24,
+      "ime": "Vasilije Jovanović",
+      "indeks": "115/24",
+      "rad": null,
+      "slike": 2,
+      "galerija": "w13-jovanovic",
+      "napomena": {
+        "sr": "tekstil: bela gaza sa žutim tilom i perlicama vezana u loptu.",
+        "en": "textile: white gauze with yellow tulle and beads tied into a ball."
+      }
+    },
+    {
+      "rb": 25,
+      "ime": "Filip Maslovarić",
+      "indeks": "191/25",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-maslovaric",
+      "napomena": {
+        "sr": "tekstil: crvena tkanina sa iglama i urolani papiri — rad u toku.",
+        "en": "textile: red fabric with pins and rolled papers — work in progress."
+      }
+    },
+    {
+      "rb": 26,
+      "ime": "Katarina Petrović",
+      "indeks": "79/24",
+      "rad": "Rukavica",
+      "slike": 4,
+      "galerija": "w13-petrovic",
+      "napomena": {
+        "sr": "tekstil: nastavak rukavice u obliku srca sa časova 11 i 12 — trikotaža i filc sa rupicama, delovi se spajaju štipaljkama.",
+        "en": "textile: the heart-shaped mitten from classes 11 and 12 continued — jersey and felt with holes, the parts joined with pegs."
+      }
+    },
+    {
+      "rb": 27,
+      "ime": "Lena Kovačić",
+      "indeks": "132/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-kovacic",
+      "napomena": {
+        "sr": "tekstil: jelke od zelene satenske trake namotane na kartonske konuse sa rupicama.",
+        "en": "textile: trees of green satin ribbon wound on cardboard cones with holes."
+      }
+    },
+    {
+      "rb": 28,
+      "ime": "Ivana Simić",
+      "indeks": "141/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-simic",
+      "napomena": {
+        "sr": "tekstil: pletenje i vezivanje traka karirane tkanine od ostataka.",
+        "en": "textile: braiding and knotting strips of checked fabric from offcuts."
+      }
+    },
+    {
+      "rb": 29,
+      "ime": "Tijana Velemir",
+      "indeks": "51/24",
+      "rad": "Ram za tkanje",
+      "slike": 2,
+      "galerija": "w13-velemir",
+      "napomena": {
+        "sr": "tekstil: kartonski ram sa prorezima kroz koje se tkaju trake trikotaže.",
+        "en": "textile: a cardboard frame with slits through which jersey strips are woven."
+      }
+    },
+    {
+      "rb": 30,
+      "ime": "Katarina Ušjak",
+      "indeks": "86/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-usjak",
+      "napomena": {
+        "sr": "tekstil: pletenice na dasci sa brojevima i pribadačama — trake označene sa 1, 2 i 3.",
+        "en": "textile: braids on a board with numbers and pins — strips marked 1, 2 and 3."
+      }
+    },
+    {
+      "rb": 31,
+      "ime": "Nađa Stanić",
+      "indeks": "151/24",
+      "rad": null,
+      "slike": 3,
+      "galerija": "w13-stanic",
+      "napomena": {
+        "sr": "tekstil: crvena usitnjena masa oblikovana u kalupu.",
+        "en": "textile: red shredded pulp shaped in a mould."
+      }
+    },
+    {
+      "rb": 32,
+      "ime": "Andrej Rackov",
+      "indeks": "41/24",
+      "rad": null,
+      "slike": 1,
+      "galerija": "w13-rackov",
+      "napomena": {
+        "sr": "tekstil: kutija sa travom od zelene tkanine na vrhu.",
+        "en": "textile: a box topped with grass of green fabric."
+      }
+    },
+    {
+      "rb": 33,
+      "ime": "Anđela Erak",
+      "indeks": "193/26",
+      "rad": null,
+      "slike": 4,
+      "galerija": "w13-erak",
+      "napomena": {
+        "sr": "tekstil: kartonska tabla sa likom devojčice koji se oblači komadićima tkanine.",
+        "en": "textile: a cardboard board with a girl figure dressed in scraps of fabric."
+      }
+    },
+    {
+      "rb": 34,
+      "ime": "Petra Nešić",
+      "indeks": "94/24",
+      "rad": null,
+      "slike": 4,
+      "galerija": "w13-nesic",
+      "napomena": {
+        "sr": "tekstil: lampa — abažur od tkanine i gaze sa lampicama, na vazi obloženoj šarenim kvadratićima.",
+        "en": "textile: a lamp — a shade of fabric and gauze with small lights, on a vase covered with coloured squares."
+      }
+    }
+  ],
+  "razjasni": [
+    {
+      "id": "kostic-indeks",
+      "sta": {
+        "sr": "Zapis 21: na kartici je indeks upisan kao „113” bez godine upisa, pa indeks ovde nije naveden.",
+        "en": "Entry 21: the card gives the index number as “113” without the enrolment year, so no index is listed here."
+      }
+    }
+  ]
+}

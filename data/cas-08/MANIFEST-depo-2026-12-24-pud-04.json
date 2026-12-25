@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "at": "2026-12-24T00:03:22.415Z",
+  "source": "depo 2026-12-24-pud-04: mejl, prosleđeno 23.12.2026: dve dopune za čas 08 — Kolokvijum 1 (poslate 19.11. i 20.11.); treća predaja čeka broj indeksa i ostaje u depou",
+  "cas": "08",
+  "depoId": "2026-12-24-pud-04",
+  "files": [
+    {
+      "file": "slike/11-taktilna-kutija/01.jpeg",
+      "izvorFile": "raw/4/IMG_1134.jpeg",
+      "rb": 11,
+      "sha256": "b1de946b63cf6b688650bb59379c65290656b317d91c41af4004e257801d1010",
+      "bytes": 3646079,
+      "mtime": "2026-12-23T22:58:39.744Z"
+    },
+    {
+      "file": "slike/11-taktilna-kutija/02.jpeg",
+      "izvorFile": "raw/4/IMG_1135.jpeg",
+      "rb": 11,
+      "sha256": "544d5640689128eda40e7e23201f13c894566f847a79beead89d9cbcf5f41165",
+      "bytes": 3725628,
+      "mtime": "2026-12-23T22:58:42.475Z"
+    },
+    {
+      "file": "slike/11-taktilna-kutija/03.jpeg",
+      "izvorFile": "raw/4/IMG_1136.jpeg",
+      "rb": 11,
+      "sha256": "879af090e85dae66a14064f133182bc7f57685488a41f4ddc214cafc7c173337",
+      "bytes": 3870311,
+      "mtime": "2026-12-23T22:58:45.244Z"
+    },
+    {
+      "file": "slike/11-taktilna-kutija/04.jpeg",
+      "izvorFile": "raw/4/IMG_1137.jpeg",
+      "rb": 11,
+      "sha256": "f4b7eef16e78857b18f3a1b709a3103482c7488809e640d8d331bf8cc2fef452",
+      "bytes": 3683625,
+      "mtime": "2026-12-23T22:58:49.247Z"
+    },
+    {
+      "file": "slike/11-taktilna-kutija/05.jpeg",
+      "izvorFile": "raw/4/IMG_1138.jpeg",
+      "rb": 11,
+      "sha256": "2777c75862d50e98040c853782dc01711d8a2e3c499e7f2e9e8c795bc2c8155e",
+      "bytes": 3290384,
+      "mtime": "2026-12-23T22:58:52.847Z"
+    },
+    {
+      "file": "slike/11-taktilna-kutija/06.jpeg",
+      "izvorFile": "raw/4/IMG_1139.jpeg",
+      "rb": 11,
+      "sha256": "8e6b3778b4449185606c65206d3153ea15a440a8727e04c391b4ede385bc1f8d",
+      "bytes": 2115572,
+      "mtime": "2026-12-23T22:58:57.649Z"
+    },
+    {
+      "file": "slike/11-taktilna-kutija/07.jpeg",
+      "izvorFile": "raw/4/IMG_1140.jpeg",
+      "rb": 11,
+      "sha256": "3187b68992c7f67e4bbe9904ccfc45a79d78cbe10e6745108df68917f95b0441",
+      "bytes": 1931360,
+      "mtime": "2026-12-23T22:58:55.807Z"
+    },
+    {
+      "file": "slike/11-taktilna-kutija/08.jpeg",
+      "izvorFile": "raw/4/IMG_1141.jpeg",
+      "rb": 11,
+      "sha256": "5034c491412074e72b21e8e7ca9006b15529d648bb68a569d3fd26b7285673cf",
+      "bytes": 2301436,
+      "mtime": "2026-12-23T22:58:54.671Z"
+    },
+    {
+      "file": "slike/03-edukativno-senzorna-tabla/02.pdf",
+      "izvorFile": "raw/5/pictures-projects.pdf",
+      "rb": 3,
+      "sha256": "0da613fdfb4be0852e2d448da632c033113cf24b176d8d9eb89e1441a9434cf2",
+      "bytes": 9201947,
+      "mtime": "2026-12-23T23:02:11.867Z"
+    }
+  ]
+}
